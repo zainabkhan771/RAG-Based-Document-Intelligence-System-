@@ -1,3 +1,4 @@
+
 # RAG-Based Document Intelligence System
 
 A production-ready, locally runnable Retrieval-Augmented Generation (RAG) system with a Streamlit interface. Users can upload multiple PDF files to build a local semantic knowledge base using local embeddings (`all-MiniLM-L6-v2`) and a local vector index (`faiss-cpu`), then ask natural language questions answered by the Groq API (`llama-3.1-8b-instant`) with source citations.
@@ -81,3 +82,4 @@ RAGSystem/
     ├── vector_store.py     # Local FAISS index & embedding manager
     └── llm_client.py       # Groq API client interface
 ```
+
